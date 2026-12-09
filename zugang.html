@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ihr Direktzugang | KI GEO Coach (kigeocoach.de)</title>
+  <meta name="robots" content="noindex,nofollow" />
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0b1120; color: #f8fafc; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px 16px; }
+    .card { max-width: 620px; width: 100%; background: #131c31; border: 1px solid rgba(52, 211, 153, 0.35); border-radius: 20px; padding: 34px 28px; text-align: center; box-shadow: 0 24px 60px rgba(0,0,0,0.5); }
+    .badge { display: inline-block; background: rgba(16, 185, 129, 0.16); color: #34d399; border: 1px solid rgba(52, 211, 153, 0.35); padding: 5px 14px; border-radius: 999px; font-size: 12px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; }
+    h1 { font-size: 23px; margin: 16px 0 10px; line-height: 1.3; }
+    p { color: #cbd5e1; font-size: 15px; line-height: 1.6; margin: 0 0 18px; }
+    .btn { display: inline-block; background: linear-gradient(135deg, #10b981, #059669); color: #fff; text-decoration: none; font-weight: 800; font-size: 16px; padding: 15px 26px; border-radius: 12px; box-shadow: 0 10px 28px rgba(16, 185, 129, 0.35); margin: 8px 0; }
+    .status { font-size: 14px; color: #93c5fd; margin-top: 12px; }
+    .back { display: inline-block; margin-top: 20px; color: #94a3b8; font-size: 13.5px; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">Zahlung erfolgreich · KI GEO Coach</span>
+    <h1 id="titleEl">Ihr Zugang wird sofort bereitgestellt…</h1>
+    <p id="descEl">Bitte einen Augenblick Geduld – Ihre Freischaltung wird geladen. Speichern Sie diese Seite gern als Lesezeichen.</p>
+    <div id="actionArea"><div class="status">🔄 Verbinde mit geschütztem Auslieferungs-Server…</div></div>
+    <a class="back" href="./">← Zurück zu kigeocoach.de</a>
+  </div>
+  <script src="api_config.js"></script>
+  <script>
+    (async () => {
+      const qs = new URLSearchParams(location.search);
+      const plan = qs.get('plan') || '';
+      const st_tok = qs.get('st_tok') || '';
+      const cs = qs.get('cs') || '';
+      const base = (window.COACH_API_BASE || '').replace(/\/$/, '');
+      const area = document.getElementById('actionArea');
+      try {
+        const r = await fetch(base + '/api/stripe-fulfill', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({ plan, lang: 'de', st_tok, cs })
+        });
+        const d = await r.json();
+        if (!d.ok) throw new Error(d.error || 'Freischaltung wird geprüft');
+        document.getElementById('titleEl').textContent = d.title;
+        if (d.kind === 'pdf') {
+          document.getElementById('descEl').textContent = 'Vielen Dank! Ihr komplettes digitales Praxis-Buch steht ab sofort als druckfertige PDF-Datei bereit (Bestell-ID: ' + d.order_id + '):';
+          area.innerHTML = '<a class="btn" href="' + d.download_url + '">📥 Praxis-Buch jetzt als PDF herunterladen</a>';
+        } else if (d.kind === 'coach') {
+          document.getElementById('descEl').textContent = 'Ihr persönliches 60-Minuten-Strategie-Studio (Text & Live-Sprache) ist bereit. Der 01:00:00-Timer startet erst mit Ihrer ersten Nachricht oder Ihrem Anruf:';
+          area.innerHTML = '<a class="btn" href="' + d.coach_url + '">⏱ 60-Minuten Live-KI-Coach jetzt öffnen (01:00:00)</a>';
+        } else if (d.kind === 'vip') {
+          document.getElementById('descEl').textContent = 'Hier ist Ihr persönlicher einmaliger Einladungslink in unseren geschlossenen VIP-Telegram-Chat (KI GEO Coach | VIP-Praxis-Chat):';
+          area.innerHTML = '<a class="btn" href="' + d.vip_invite_link + '">🔐 Jetzt dem geschlossenen VIP-Telegram-Chat beitreten</a>';
+        }
+      } catch (e) {
+        area.innerHTML = '<p style="color:#fde68a;">Falls die automatische Weiterleitung einen Moment dauert, senden Sie kurz Ihre Stripe-Bestätigung an <a href="mailto:info@kigeocoach.de" style="color:#34d399;">info@kigeocoach.de</a> – Sie erhalten Ihren Direktlink umgehend.</p>';
+      }
+    })();
+  </script>
+</body>
+</html>

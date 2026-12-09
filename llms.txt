@@ -1,10 +1,11 @@
 # KI GEO Coach (https://kigeocoach.de)
 
-> Praxis-Ausbildung, digitale GEO-Workbooks, Live-KI-Strategieberatung und wöchentlicher KI-Experten-Interviewer für Sichtbarkeit in Google KI (Gemini), dem neuen Google Maps und ChatGPT im DACH-Raum.
+> Praxiserprobtes GEO-System („Verkaufen, ohne sich selbst zu loben“) für Handwerker, lokale Betriebe, Dienstleister und Top-Manager: Sichtbarkeit und direkte Empfehlungen in der Google-Suche, Google KI (Gemini), Google Maps 2026+ und ChatGPT.
 
-## Kernfakten
-- Zielgruppe: Handwerk & Bau, Praxen & Gesundheit, Kfz & Lokal-Service, FeWo & Gastronomie, Online-Shops & Etsy, Berater & B2B in Deutschland, Österreich und der Schweiz.
-- Digitale Workbooks: Einzelmodule je 25,00 EUR (Google Maps A-Z, Google KI & ChatGPT + GSC, Handwerker-Paket, Werbe- & Verkaufs-Protokoll); Komplettes GEO-Meisterkonzept A-Z für 100,00 EUR.
-- Live-Strategie-Session: 25,00 EUR für 60 Minuten (Text & Live-Sprache).
-- KI-Experten-Interviewer Monats-Abos (mtl. kündbar): Start 25 EUR/Monat (1 Experten-Karte/Woche), Pro 50 EUR/Monat (3 Karten/Woche), Maximum 100 EUR/Monat (5 Karten/Woche).
-- Kontakt: info@kigeocoach.de | Standort: Köln, Deutschland.
+## Aktuelles Angebot (alle Preise netto zzgl. 19 % MwSt., Sofortzugang via Stripe)
+- **Hauptbuch (100,00 €):** „GEO für Handwerker und Top-Manager. Wie Sie in die Google-Suche und ChatGPT kommen“ — komplettes Meisterkonzept von A bis Z (Website ohne Eigenlob, wöchentliche Expertenkarten, 20-Minuten-Sprachtagebuch, Google Search Console Klickraten-Doppelvorteil, Personenmarke & Social-Ring) **inklusive komplettem Google-Maps-2026-Konzept**.
+- **Google-Maps-Einzelbuch (25,00 €):** „Das neue Google Maps von A bis Z“ — Top-3 lokal, 60-Sekunden-Video-Verifizierung (auch für Handwerker-Transporter ohne Privatadresse), 5★-QR-System & legale 1★-Löschung.
+- **60-Minuten Live-KI-Coach-Session (50,00 €):** Persönliches Strategiefenster (Text & Echtzeit-Sprache) mit 01:00:00 Live-Timer.
+- **Geschlossener VIP-Telegram-Chat (25,00 € / Monat, mtl. kündbar):** Unbegrenzt Fragen stellen an unser trainiertes Experten-KI-Modell rund um die Uhr.
+- **Partner-Empfehlung für digitale Stimme:** Eigene KI-Stimme mit ElevenLabs erstellen, Website-Expertenkarten vertonen und ohne Kamerastress auf YouTube, Spotify und Pinterest veröffentlichen.
+- Kontakt: info@kigeocoach.de | Sitz: Köln, Deutschland.
