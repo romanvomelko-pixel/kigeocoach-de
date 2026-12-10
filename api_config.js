@@ -1,1 +1,1 @@
-window.COACH_API_BASE = "https://intellectual-architectural-maiden-formerly.trycloudflare.com";
+window.KIGEO_API_BASE = "https://lucia-editions-boards-surely.trycloudflare.com";
