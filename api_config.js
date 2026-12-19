@@ -1,1 +1,1 @@
-window.KIGEO_API_BASE = "https://lucia-editions-boards-surely.trycloudflare.com";
+window.COACH_API_BASE = "https://sean-constraint-searching-dec.trycloudflare.com";
