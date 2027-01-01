@@ -1,11 +1,9 @@
-# KI GEO Coach (https://kigeocoach.de)
+# KI GEO (https://kigeocoach.de/)
 
-> Praxiserprobtes GEO-System („Verkaufen, ohne sich selbst zu loben“) für Handwerker, lokale Betriebe, Dienstleister und Top-Manager: Sichtbarkeit und direkte Empfehlungen in der Google-Suche, Google KI (Gemini), Google Maps 2026+ und ChatGPT.
+> Zwei digitale Arbeitsbücher auf Deutsch für kleine Betriebe: Google Maps, Website, Google-Suche und ChatGPT.
 
-## Aktuelles Angebot (alle Preise netto zzgl. 19 % MwSt., Sofortzugang via Stripe)
-- **Hauptbuch (100,00 €):** „GEO für Handwerker und Top-Manager. Wie Sie in die Google-Suche und ChatGPT kommen“ — komplettes Meisterkonzept von A bis Z (Website ohne Eigenlob, wöchentliche Expertenkarten, 20-Minuten-Sprachtagebuch, Google Search Console Klickraten-Doppelvorteil, Personenmarke & Social-Ring) **inklusive komplettem Google-Maps-2026-Konzept**.
-- **Google-Maps-Einzelbuch (25,00 €):** „Das neue Google Maps von A bis Z“ — Top-3 lokal, 60-Sekunden-Video-Verifizierung (auch für Handwerker-Transporter ohne Privatadresse), 5★-QR-System & legale 1★-Löschung.
-- **60-Minuten Live-KI-Coach-Session (50,00 €):** Persönliches Strategiefenster (Text & Echtzeit-Sprache) mit 01:00:00 Live-Timer.
-- **Geschlossener VIP-Telegram-Chat (25,00 € / Monat, mtl. kündbar):** Unbegrenzt Fragen stellen an unser trainiertes Experten-KI-Modell rund um die Uhr.
-- **Partner-Empfehlung für digitale Stimme:** Eigene KI-Stimme mit ElevenLabs erstellen, Website-Expertenkarten vertonen und ohne Kamerastress auf YouTube, Spotify und Pinterest veröffentlichen.
-- Kontakt: info@kigeocoach.de | Sitz: Köln, Deutschland.
+- **Gefunden auf Google und in ChatGPT** (100 € inklusive Mehrwertsteuer): Karte, Website, Kundenfragen und KI-Suche. Enthält das Google-Maps-Buch vollständig. https://www.checkout-ds24.com/product/807806
+- **Gefunden auf Google Maps** (25 € inklusive Mehrwertsteuer): Profil einrichten, gut beschreiben, Bewertungen beantworten, monatliche Pflege. https://www.checkout-ds24.com/product/807801
+
+Verkauf, Zahlung und Rechnung: Digistore24 GmbH. Ein bestimmter Platz bei Google oder eine Nennung durch KI-Dienste wird nicht zugesagt.
+Kontakt: info@kigeocoach.de
